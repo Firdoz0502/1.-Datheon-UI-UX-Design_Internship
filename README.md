@@ -33,3 +33,14 @@ FinPay is a modern fintech mobile wallet UI/UX design created to provide users w
 ## Project Status
 UI design and prototype interactions completed.
 
+---
+
+## Additional Project – LuxeCart E-Commerce Checkout
+
+An interactive e-commerce checkout prototype created as part of the Datheon UI/UX Design Internship.
+
+**Features:** Shopping cart, product management, address selection, payment methods, payment confirmation, order success and order details.
+
+[View LuxeCart Project](E-Commerce-Checkout/README.md)
+
+[View Interactive Figma Prototype](https://www.figma.com/proto/BbekWD6mwQJ9ueCb9lcn7y/finpay-project?node-id=96-19314&p=f&t=zyjIvfnjNvKrKaiL-1&scaling=min-zoom&content-scaling=fixed&page-id=92%3A3&starting-point-node-id=94%3A3&show-proto-sidebar=1)
