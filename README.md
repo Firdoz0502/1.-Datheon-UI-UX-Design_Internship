@@ -21,6 +21,7 @@ FinPay is a modern fintech mobile wallet UI/UX design created to provide users w
 - Input fields
 - Primary and secondary buttons
 - Reusable UI components
+  [View Design System](Design_system.png)
 
 ## Prototype
 [View FinPay Figma Design](https://www.figma.com/design/BbekWD6mwQJ9ueCb9lcn7y/Untitled?node-id=0-1&t=jrQ9eNjv9J2Tpopp-1)
